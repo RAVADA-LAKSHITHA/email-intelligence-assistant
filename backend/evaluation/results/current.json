@@ -78,7 +78,13 @@
       "action_item_description": "Confirm if you are going to the movie so tickets can be booked.",
       "deadline": "2026-11-17"
     },
-    "e12": null,
+    "e12": {
+      "category": "Personal",
+      "summary": "Mom sent a birthday greeting wishing you a wonderful day.",
+      "has_action_item": false,
+      "action_item_description": null,
+      "deadline": null
+    },
     "e13": {
       "category": "Promotions",
       "summary": "ProNet is notifying you that 14 people viewed your profile and is encouraging you to upgrade to a premium account to see their identities.",

@@ -141,9 +141,27 @@
       "action_item_description": null,
       "deadline": null
     },
-    "e21": null,
-    "e22": null,
-    "e23": null,
+    "e21": {
+      "category": "Security",
+      "summary": "You have received a sudo authentication verification code.",
+      "has_action_item": true,
+      "action_item_description": "Use the verification code to authenticate your session.",
+      "deadline": "2026-11-16"
+    },
+    "e22": {
+      "category": "Work",
+      "summary": "Lakshitha is requesting the final project report to be submitted by tomorrow evening.",
+      "has_action_item": true,
+      "action_item_description": "Submit final project report and confirm completion",
+      "deadline": "2026-11-17"
+    },
+    "e23": {
+      "category": "Education",
+      "summary": "The weekly PyDigest newsletter provides tips and tricks for Python programming, including list comprehensions and f-strings.",
+      "has_action_item": false,
+      "action_item_description": null,
+      "deadline": null
+    },
     "e24": {
       "category": "Education",
       "summary": "The college has opened applications for merit scholarships which must be submitted via the student portal.",
@@ -151,7 +169,13 @@
       "action_item_description": "Submit a merit scholarship application via the student portal",
       "deadline": "2026-11-28"
     },
-    "e25": null,
+    "e25": {
+      "category": "Work",
+      "summary": "Rahul sent the notes from Monday's meeting for your reference.",
+      "has_action_item": false,
+      "action_item_description": null,
+      "deadline": null
+    },
     "e26": {
       "category": "Work",
       "summary": "Sneha has requested a review of the pull request regarding the login fix.",
@@ -229,7 +253,13 @@
       "action_item_description": "Click the link and enter password",
       "deadline": null
     },
-    "e37": null,
+    "e37": {
+      "category": "Work",
+      "summary": "The HR department is welcoming the recipient to the team and requesting they complete onboarding documentation.",
+      "has_action_item": true,
+      "action_item_description": "Complete the onboarding form",
+      "deadline": "2026-11-18"
+    },
     "e38": {
       "category": "Promotions",
       "summary": "CloudSkills is hosting a free webinar on cloud careers and invites the recipient to register to receive the access link.",
@@ -244,6 +274,12 @@
       "action_item_description": "Send your updated resume to the recruiter",
       "deadline": "2026-11-17"
     },
-    "e40": null
+    "e40": {
+      "category": "Promotions",
+      "summary": "Your weekly personalized music playlist from MusicBox is now available to listen to.",
+      "has_action_item": false,
+      "action_item_description": null,
+      "deadline": null
+    }
   }
 }
