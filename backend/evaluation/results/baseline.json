@@ -1,0 +1,249 @@
+{
+  "prompt": "baseline",
+  "predictions": {
+    "e01": {
+      "category": "Finance",
+      "summary": "Your electricity bill for October is Rs 1,450.",
+      "has_action_item": true,
+      "action_item_description": "Pay electricity bill online",
+      "deadline": "2026-11-25"
+    },
+    "e02": {
+      "category": "Finance",
+      "summary": "Sample Bank has provided your monthly account statement for October.",
+      "has_action_item": false,
+      "action_item_description": null,
+      "deadline": null
+    },
+    "e03": {
+      "category": "Education",
+      "summary": "Prof. Rao is reminding students to submit Assignment 3 on the portal before the deadline to avoid a grade penalty.",
+      "has_action_item": true,
+      "action_item_description": "Submit Assignment 3 on the portal",
+      "deadline": "2026-11-20"
+    },
+    "e04": {
+      "category": "Education",
+      "summary": "The college exam cell has released the mid-semester examination schedule, with exams starting on November 30th.",
+      "has_action_item": false,
+      "action_item_description": null,
+      "deadline": "2026-11-30"
+    },
+    "e05": {
+      "category": "Security",
+      "summary": "You have received a verification code to authenticate a sign-in attempt.",
+      "has_action_item": true,
+      "action_item_description": "Use the provided code to complete your sign-in verification.",
+      "deadline": null
+    },
+    "e06": {
+      "category": "Security",
+      "summary": "You are requested to verify your recovery email address to prevent your account from being locked.",
+      "has_action_item": true,
+      "action_item_description": "Verify the recovery email address",
+      "deadline": "2026-11-23"
+    },
+    "e07": {
+      "category": "Education",
+      "summary": "The sender is reminding you to complete a language lesson to maintain your 3-day learning streak.",
+      "has_action_item": true,
+      "action_item_description": "Complete a language lesson",
+      "deadline": "2026-11-16"
+    },
+    "e08": {
+      "category": "Promotions",
+      "summary": "LearnHub is offering a 50% discount on all courses for the upcoming weekend.",
+      "has_action_item": true,
+      "action_item_description": "Use code WEEKEND50 at checkout to redeem the discount.",
+      "deadline": "2026-11-22"
+    },
+    "e09": {
+      "category": "Work",
+      "summary": "Acme HR has invited you for an interview for the Software Intern position.",
+      "has_action_item": true,
+      "action_item_description": "Reply to the email to confirm your interview slot.",
+      "deadline": "2026-11-19"
+    },
+    "e10": {
+      "category": "Work",
+      "summary": "Rahul has announced that the team standup meeting has been rescheduled to 4 pm today.",
+      "has_action_item": true,
+      "action_item_description": "Attend the team standup meeting at 4 pm",
+      "deadline": "2026-11-16"
+    },
+    "e11": {
+      "category": "Personal",
+      "summary": "Ananya is asking for confirmation regarding movie plans for this coming Saturday.",
+      "has_action_item": true,
+      "action_item_description": "Confirm attendance for the movie so tickets can be booked.",
+      "deadline": "2026-11-17"
+    },
+    "e12": {
+      "category": "Personal",
+      "summary": "Mom sent a birthday greeting to wish the recipient a wonderful day.",
+      "has_action_item": false,
+      "action_item_description": null,
+      "deadline": null
+    },
+    "e13": {
+      "category": "Social",
+      "summary": "You received a notification that 14 people viewed your profile this week, with an invitation to upgrade to Premium to view their identities.",
+      "has_action_item": false,
+      "action_item_description": null,
+      "deadline": null
+    },
+    "e14": {
+      "category": "Social",
+      "summary": "Rohit has tagged you in a new photo on PhotoShare.",
+      "has_action_item": true,
+      "action_item_description": "View the tagged photo",
+      "deadline": null
+    },
+    "e15": {
+      "category": "Spam",
+      "summary": "An unsolicited email claiming you have won a free phone and requesting bank details to claim it.",
+      "has_action_item": true,
+      "action_item_description": "Do not click the link or provide bank details.",
+      "deadline": "2026-11-17"
+    },
+    "e16": {
+      "category": "Finance",
+      "summary": "This email is a confirmation receipt for a successfully paid invoice of Rs 799 from Cloudhost.",
+      "has_action_item": false,
+      "action_item_description": null,
+      "deadline": null
+    },
+    "e17": {
+      "category": "Finance",
+      "summary": "StreamPlus was unable to process your subscription payment.",
+      "has_action_item": true,
+      "action_item_description": "Update payment method to avoid subscription cancellation",
+      "deadline": "2026-11-20"
+    },
+    "e18": {
+      "category": "Education",
+      "summary": "Dr. Meena requests that lab records be submitted to the department office.",
+      "has_action_item": true,
+      "action_item_description": "Submit lab records to the department office",
+      "deadline": "2026-11-23"
+    },
+    "e19": {
+      "category": "Education",
+      "summary": "CourseWorld is recommending the 'Machine Learning Basics' course based on your interests.",
+      "has_action_item": true,
+      "action_item_description": "Enroll in the recommended course",
+      "deadline": null
+    },
+    "e20": {
+      "category": "Promotions",
+      "summary": "Your order 123 has been shipped and is scheduled to arrive this Thursday.",
+      "has_action_item": false,
+      "action_item_description": null,
+      "deadline": null
+    },
+    "e21": null,
+    "e22": null,
+    "e23": null,
+    "e24": {
+      "category": "Education",
+      "summary": "The college has opened applications for merit scholarships which must be submitted via the student portal.",
+      "has_action_item": true,
+      "action_item_description": "Submit a merit scholarship application via the student portal",
+      "deadline": "2026-11-28"
+    },
+    "e25": null,
+    "e26": {
+      "category": "Work",
+      "summary": "Sneha has requested a review of the pull request regarding the login fix.",
+      "has_action_item": true,
+      "action_item_description": "Review the pull request for the login fix.",
+      "deadline": "2026-11-18"
+    },
+    "e27": {
+      "category": "Social",
+      "summary": "You have successfully connected with Neha on the ProNet platform.",
+      "has_action_item": false,
+      "action_item_description": null,
+      "deadline": null
+    },
+    "e28": {
+      "category": "Promotions",
+      "summary": "ShopNow is offering a flash sale with up to 70% off expiring today.",
+      "has_action_item": true,
+      "action_item_description": "Shop the sale before it ends",
+      "deadline": "2026-11-16"
+    },
+    "e29": {
+      "category": "Finance",
+      "summary": "The tax department has processed your refund of Rs 5,200 and it has been credited to your account.",
+      "has_action_item": false,
+      "action_item_description": null,
+      "deadline": null
+    },
+    "e30": {
+      "category": "Finance",
+      "summary": "This is a reminder that the rent payment of Rs 12,000 is due on December 1st.",
+      "has_action_item": true,
+      "action_item_description": "Pay rent of Rs 12,000",
+      "deadline": "2026-12-01"
+    },
+    "e31": {
+      "category": "Personal",
+      "summary": "Your uncle is inviting you to a family dinner this coming Sunday and requests an RSVP.",
+      "has_action_item": true,
+      "action_item_description": "RSVP to the dinner invitation",
+      "deadline": "2026-11-22"
+    },
+    "e32": {
+      "category": "Promotions",
+      "summary": "The free trial for DesignPro will expire in three days on November 19th.",
+      "has_action_item": true,
+      "action_item_description": "Upgrade your subscription to maintain access to your projects.",
+      "deadline": "2026-11-19"
+    },
+    "e33": {
+      "category": "Education",
+      "summary": "The Data Structures class scheduled for tomorrow has been cancelled, with a makeup session to be announced later.",
+      "has_action_item": false,
+      "action_item_description": null,
+      "deadline": null
+    },
+    "e34": {
+      "category": "Education",
+      "summary": "The college exam cell has released the hall ticket for upcoming exams.",
+      "has_action_item": true,
+      "action_item_description": "Download the hall ticket from the student portal",
+      "deadline": "2026-11-27"
+    },
+    "e35": {
+      "category": "Security",
+      "summary": "This email notifies you that your account password was successfully changed on November 15th.",
+      "has_action_item": false,
+      "action_item_description": null,
+      "deadline": null
+    },
+    "e36": {
+      "category": "Security",
+      "summary": "An urgent notification claiming the mailbox is full and requesting a password entry via a link to prevent deletion.",
+      "has_action_item": true,
+      "action_item_description": "Click the link and enter password",
+      "deadline": null
+    },
+    "e37": null,
+    "e38": {
+      "category": "Promotions",
+      "summary": "CloudSkills is hosting a free webinar on cloud careers and invites the recipient to register to receive the access link.",
+      "has_action_item": true,
+      "action_item_description": "Register for the webinar",
+      "deadline": "2026-11-21"
+    },
+    "e39": {
+      "category": "Work",
+      "summary": "A recruiter is requesting an updated copy of your resume to proceed to the next stage of the hiring process.",
+      "has_action_item": true,
+      "action_item_description": "Send your updated resume to the recruiter",
+      "deadline": "2026-11-17"
+    },
+    "e40": null
+  }
+}
